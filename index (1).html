@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official personal portfolio of VORTEX. Explore projects, skills, and contact links.">
+<meta name="author" content="VORTEX">
+<meta name="robots" content="index, follow">
+<title>VORTEX | Official Portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080a10;color:#f4f6ff;font-family:Arial,Helvetica,sans-serif}
+.wrap{width:min(900px,92%);margin:auto}header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;letter-spacing:3px}.logo span,h1 span{color:#ff355e}nav a{color:#b9c0d4;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{min-height:72vh;display:flex;flex-direction:column;justify-content:center;padding:65px 0}.tag{color:#ff5575;letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(48px,10vw,90px);line-height:.98;margin:18px 0}.intro{max-width:600px;color:#b9c0d4;line-height:1.8;font-size:17px}
+.btn{display:inline-block;margin-top:22px;padding:13px 20px;border:1px solid #ff355e;border-radius:8px;color:white;text-decoration:none}
+section{padding:48px 0;border-top:1px solid #202536}h2{font-size:28px;margin-top:0}.muted{color:#aeb6cb;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:#101521;border:1px solid #252d40;border-radius:12px;padding:20px}
+.card h3{margin-top:0;color:#ff6681}footer{padding:28px 0;color:#858da3;font-size:13px;text-align:center}
+@media(max-width:560px){nav a{margin-left:9px;font-size:12px}.hero{min-height:65vh}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="logo">VOR<span>TEX</span></div><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main class="wrap">
+<div class="hero"><div class="tag">PERSONAL PORTFOLIO</div><h1>HELLO,<br>I'M <span>VORTEX.</span></h1>
+<p class="intro">Welcome to my official website. I'm learning technology, web development, and cybersecurity. This is where I share my projects and learning journey.</p>
+<a class="btn" href="#about">Explore my profile</a></div>
+<section id="about"><h2>About Me</h2><p class="muted">I'm a curious learner interested in technology and building things for the web. This portfolio will grow as I learn and create new projects.</p></section>
+<section id="projects"><h2>Projects &amp; Skills</h2><div class="grid">
+<div class="card"><h3>Web Development</h3><p class="muted">Learning to create responsive websites with HTML, CSS, and JavaScript.</p></div>
+<div class="card"><h3>Cybersecurity</h3><p class="muted">Exploring online safety, security basics, and responsible learning.</p></div>
+<div class="card"><h3>My Projects</h3><p class="muted">Project links will be added here as they become available.</p></div>
+</div></section>
+<section id="contact"><h2>Contact</h2><p class="muted">Add your public professional links here. Avoid publishing your home address, phone number, school, or other private information.</p>
+<p class="muted">GitHub: <a href="https://github.com/x3vortex0" style="color:#ff6681">github.com/x3vortex0</a></p></section>
+</main><footer>© <span id="year"></span> VORTEX · Personal portfolio</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
