@@ -1,0 +1,2 @@
+# x3vortex0.github.io
+OFFICIAL PERSONAL PORTFOLIO OF VORTEX!!
